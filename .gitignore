@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+
+# Generated app artifacts
+history/translations.csv
+output.mp3
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Large local model weights
+models/mbart_multilingual_model/model.safetensors

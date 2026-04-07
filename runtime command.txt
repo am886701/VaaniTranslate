@@ -1,0 +1,4 @@
+.\.venv\Scripts\Activate.ps1
+python -m streamlit run app/streamlit_app.py
+# Hot-reload watcher is disabled via .streamlit/config.toml to avoid
+# optional transformers vision imports (for example torchvision).

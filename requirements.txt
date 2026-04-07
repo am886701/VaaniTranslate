@@ -1,0 +1,10 @@
+torch
+transformers
+streamlit
+streamlit-mic-recorder
+sentencepiece
+openai-whisper
+gtts
+sounddevice
+scipy
+pandas
